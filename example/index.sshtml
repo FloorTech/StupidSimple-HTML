@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en">
+
+<sshtml::head {"other_tags": ["<meta charset=\"utf-8\" />","<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no\" />"],"meta": {"description": "Hello!"},"styles": ["style.css"],"scripts": [{"type": "module","src": "script.js"}]} />
+
+<body>
+    <h1>Hello, World!</h1>
+    <sshtml::component shart.sshtml />
+</body>
+
+</html>
